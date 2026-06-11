@@ -1,0 +1,10 @@
+name: RadiusPickaxe
+version: '2.1'
+main: com.padawan.radiuspickaxe.RadiusPickaxePlugin
+api-version: '1.21'
+author: Padawan
+description: Provides a 3x3 radius block breaking pickaxe.
+commands:
+  radiuspickaxe:
+    description: Gives the special 3x3 radius pickaxe.
+    permission: radiuspickaxe.give
